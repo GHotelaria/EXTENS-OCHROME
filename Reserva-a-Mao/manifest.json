@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Reserva à Mão",
+  "version": "1.1.0",
+  "minimum_chrome_version": "116",
+  "description": "Copia dados da reserva do Cloudbeds para emissão de nota fiscal.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "Reserva à Mão"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://hotels.cloudbeds.com/*"
+      ],
+      "js": [
+        "extract.js",
+        "capture.js"
+      ]
+    }
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+9"
+      }
+    }
+  }
+}

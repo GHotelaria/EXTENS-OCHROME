@@ -1,0 +1,22 @@
+Reserva à Mão
+
+Extraia o ZIP. No Chrome, abra chrome://extensions, ative o Modo do desenvolvedor,
+clique em Carregar sem compactação e selecione a pasta Reserva-a-Mao.
+Recarregue o calendário do Cloudbeds após instalar.
+
+Abra o painel pelo ícone da extensão ou com Ctrl+Shift+9 e clique numa reserva no calendário.
+O painel acompanha a troca de abas na mesma janela. Se estiver fechado, você
+também pode usar o botão Abrir Reserva à Mão na janela da reserva.
+
+Cada campo tem seu botão Copiar. Copiar dados fiscais copia o ID principal,
+o Total Geral e as duas datas. O ID da Expedia aparece quando disponível.
+Use o histórico para buscar pelo nome ou ID e clique para expandir a reserva.
+O histórico fica no perfil do Chrome e guarda uma entrada por ID de reserva.
+
+
+
+Para atualizar uma instalação existente, copie os arquivos desta versão para
+a mesma pasta já carregada no Chrome. Em chrome://extensions, clique no botão
+de recarregar da Reserva à Mão e atualize a página do Cloudbeds. Isso mantém
+o histórico existente. Na seção Histórico, expanda uma reserva e clique em
+Apagar do histórico para remover somente aquela entrada.

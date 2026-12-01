@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva à Mão</title>
+  <link rel="stylesheet" href="panel.css">
+  <script src="panel.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Reserva à Mão</h1>
+    <p id="empty">Abra uma reserva no calendário do Cloudbeds.</p>
+    <section id="current"></section>
+    <p role="status" id="status"></p>
+    <section aria-labelledby="history-title">
+      <h2 id="history-title">Histórico</h2>
+      <label for="search">Buscar por nome ou ID</label>
+      <input id="search" type="search">
+      <p id="history-empty"></p>
+      <div id="history"></div>
+    </section>
+  </main>
+</body>
+</html>
+
